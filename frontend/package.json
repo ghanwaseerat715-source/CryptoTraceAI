@@ -1,0 +1,1 @@
+{"name":"cryptotrace-ai-frontend","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"tsc && vite build"},"dependencies":{"@vitejs/plugin-react":"latest","lucide-react":"latest","react":"latest","react-dom":"latest","recharts":"latest","typescript":"latest","vite":"latest"},"devDependencies":{"@types/react":"^19.3.4","@types/react-dom":"^19.3.0"}}
